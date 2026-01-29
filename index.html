@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🛍️ Trendy Store</h1>
+    <p>Find products you love</p>
+  </header>
+
+  <div class="filters">
+    <button onclick="filterItems('all')">All</button>
+    <button onclick="filterItems('clothing')">Clothing</button>
+    <button onclick="filterItems('electronics')">Electronics</button>
+    <button onclick="filterItems('accessories')">Accessories</button>
+  </div>
+
+  <div class="products" id="productList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
